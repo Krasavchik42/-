@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  background-color: rgb(0, 0, 0);
+}
+a{
+    text-decoration: none;
+    color: black;
+    display: inline;
+}
+ul {
+  list-style: none;
+}
+h1,a{
+    margin: 0;
+    display:flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+h2{
+  padding: 20px 80px;
+  display: flex;
+  justify-content: center;
+background: #d10000;
+background: linear-gradient(90deg, rgba(209, 0, 0, 1) 0%, rgba(255, 31, 31, 1) 16%, rgba(255, 102, 102, 1) 50%, rgba(255, 25, 25, 1) 79%, rgba(189, 0, 0, 1) 100%);
+  border-radius: 100px;
+  font-size: 65px;
+}
+.barrier{ 
+  padding:  30px;
+  background-image: url(images/lufil.jpg);
+  background-size: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 800px;
+  border-radius: 30px;
+  font-size: 25px;
+}
+.fon{
+  background-image: url(images/fon_Onepiece.jpg);
+  background-position: right;
+  
+  background-repeat: repeat;
+}
+.klever{
+   padding: 20px 80px;
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(0, 0, 0, 1) 100%);
+  border-radius: 100px;
+  font-size: 65px;
+}
+.barrier1{
+  padding:  30px;
+  background-image: url(images/asta.jpg);
+  background-size: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 800px;
+  border-radius: 30px;
+  font-size: 25px;
+}
+.fon2{
+  background-image: url(images/fon_clover.jpg);
+}
+.hxh{
+  padding: 20px 80px;
+  display: flex;
+  justify-content: center;
+background: #00ff08;
+background: linear-gradient(90deg, rgba(0, 255, 8, 1) 0%, rgba(0, 255, 106, 1) 50%, rgba(0, 161, 35, 1) 81%, rgba(10, 117, 0, 1) 100%);
+  border-radius: 100px;
+  font-size: 65px;
+}
+.fon_hxh{
+  background-image: url(images/fon_hxh.jpg);
+  background-repeat: repeat;
+}
+.barrier2{
+  padding:  30px;
+  background-image: url(images/hxh.jpg);
+  background-size: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 800px;
+  border-radius: 30px;
+  font-size: 25px;
+  color: white;
+}
+.top{
+  position: fixed;
+  right: 0;
+  width: 100px;
+  border-radius: 100px;
+  top: 0;
+}
+.blue{
+  padding: 20px 80px;
+  display: flex;
+  justify-content: center;
+background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 18%, rgba(0, 162, 255, 1) 53%, rgba(0, 100, 143, 1) 81%, rgba(0, 85, 102, 1) 100%);
+  border-radius: 100px;
+  font-size: 65px;
+}
+.barrier3{
+  padding:  30px;
+  background-image: url(images/blue.jpg);
+  background-size: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 800px;
+  border-radius: 30px;
+  font-size: 25px;
+}
+.fonblue{
+background-image: url(images/fon_blue.jpg);
+background-size: cover;
+}
+.barrier4{
+  padding:  30px;
+  background-image: url(images/ston.jpg);
+  background-size : contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 800px;
+  border-radius: 30px;
+  font-size: 25px;
+}
+.stone{
+  background-image: url(images/fon_stoun.jpg);
+  background-repeat: repeat;
+}
+.doctor{
+  padding: 20px 80px;
+  display: flex;
+  justify-content: center;
+  background: #2A7B9B;
+  background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+  border-radius: 100px;
+  font-size: 65px;
+}
